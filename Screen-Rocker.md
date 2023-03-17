@@ -1,3 +1,4 @@
+---
 ## How it works
 Screen Rocker refers to an external tool that updates a file (RoAState.json) that we can utilize for controlling the Stream Tool.
 The external tool must be setup to do the full automation. That will be covered below in the installation guide.
@@ -69,3 +70,4 @@ Those of you who cant use the Screen Rocker tool, are using workshop, or using r
 ## Enable 'In Match' Override
 This has a primary purpose of being used to override the RoAState.json that indicates if players are in a match or not.
 This is important because the way Screen Rocker controls OBS from the Stream Tool is partly ran by this value. This toggle allows you to override the value yourself, which works for everyone (including those who aren't even using the Screen Rocker application).
+---
