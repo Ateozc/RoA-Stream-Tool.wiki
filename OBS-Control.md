@@ -3,6 +3,15 @@ If used with the Screen Rocker plugin, you can also have this control OBS automa
 
 But it does come with a slight drawback: you will have to open one of the files and update a specific line of information.
 
+## How it Works
+This plugin gives the Stream Tool the ability to connect to your OBS application via a websocket. This is probably the best way to control OBS from another tool. This is also the method used by other applications such as Stream Deck.
+
+When used, this gives you the ability to control parts of OBS.
+The OBS Control is fairly basic at this point in time and only lets you start/stop recording.
+
+It has more functionality that is used by the automation for Screen Rocker. If you would like that, please navigate to that plugins documentation on setup and how to use it.
+
+## Setup
 So, lets get into it.
 
 Once you have followed the install instuctions on the main page, we can begin.
