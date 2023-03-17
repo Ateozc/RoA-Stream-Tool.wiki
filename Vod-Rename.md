@@ -30,7 +30,7 @@ After you confirmed this, follow these steps to ensure proper Vod renaming.
 I do have a recommendation before you use this:
 1. In OBS, make sure your recording directory is the same as the Vod Directory you intend to use.
 2. In OBS, make sure your screenshot directory is the same as the Vod Directory you intend to use.
-3. In the Vod Directory folder, ensure no other files could cause issues/be renamed. Reminder: This will rename ALL mp4, flv, and png files in that folder (items within other folders are fine).
+3. In the Vod Directory folder, ensure no other files could cause issues/be renamed. Reminder: This will rename _**ALL**_ mp4, flv, and png files in that folder (items within other folders are fine).
 
 That said, here the steps to renaming vod files from the Stream Tool.
 1. In the settings section, look for the field "Vod Directory"
