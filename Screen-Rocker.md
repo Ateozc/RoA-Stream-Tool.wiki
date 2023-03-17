@@ -61,11 +61,11 @@ That section will give you a complete rundown of what you can/can't do.
 You will still want to read about what each toggle does, as that section will reference them. Most are self explanatory.
 Alright. Lets walk through what each toggle does so you know how to use it.
 ---
-Enable Screen Rocker
+## Enable Screen Rocker
 This enables the functionality of "using" the RoAState.json. This doesn't mean it actually uses any of it.
 With this enabled, you are able to control OBS, even if you dont use the other toggles. Neat right?
 Those of you who cant use the Screen Rocker tool, are using workshop, or using replays can still get most of the functionality out of this.
 ---
-Enable 'In Match' Override
+## Enable 'In Match' Override
 This has a primary purpose of being used to override the RoAState.json that indicates if players are in a match or not.
 This is important because the way Screen Rocker controls OBS from the Stream Tool is partly ran by this value. This toggle allows you to override the value yourself, which works for everyone (including those who aren't even using the Screen Rocker application).
