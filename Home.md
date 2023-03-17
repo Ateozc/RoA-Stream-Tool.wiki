@@ -6,4 +6,4 @@ For general installation, go here:
 You can find information about each plugin below:
 - [EasyGUISection](https://github.com/Ateozc/RoA-Stream-Tool/wiki/EasyGUISection)
 - [OBS Control](https://github.com/Ateozc/RoA-Stream-Tool/wiki/OBS-Control)
-- 
+- [Vod Rename](https://github.com/Ateozc/RoA-Stream-Tool/wiki/Vod-Rename)
