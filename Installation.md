@@ -1,4 +1,3 @@
-## Installation
 Installation is supposed to be as simple as installing Readeks version. My plugins simply add a few files here and there, so no real issues combining the 2.
 Depending on if you already have the stream tool or not will change this slightly.
 
