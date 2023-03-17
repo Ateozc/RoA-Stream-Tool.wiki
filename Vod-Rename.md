@@ -16,8 +16,8 @@ The possibilites are as such:
 
 Once it has the filenames, it will then also create a few new folders at the specified directory.
 Example:
-Vod Directory: C:\User\Videos
-<br/>After Rename: C:\User\Videos\{TournamentName}\{Game}\MatchInfo.mp4
+* Vod Directory: C:\User\Videos
+* After Rename: C:\User\Videos\{TournamentName}\{Game}\MatchInfo.mp4
 
 Tournament Name is the one you enter into the Stream Tool.
 Game is either Rivals of Aether or Rivals Workshop (dependent on your selection in the settings).
