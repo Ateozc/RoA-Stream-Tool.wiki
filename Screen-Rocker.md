@@ -62,7 +62,7 @@ That section will give you a complete rundown of what you can/can't do.
 You will still want to read about what each toggle does, as that section will reference them. Most are self explanatory.
 Alright. Lets walk through what each toggle does so you know how to use it.
 ---
-##Toggles and what they do
+## Toggles and what they do
 ### Enable Screen Rocker
 This enables the functionality of "using" the RoAState.json. This doesn't mean it actually uses any of it.
 With this enabled, you are able to control OBS, even if you dont use the other toggles. Neat right?
