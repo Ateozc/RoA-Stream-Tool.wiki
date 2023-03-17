@@ -4,6 +4,6 @@ For general installation, go here:
 [Install Guide](https://github.com/Ateozc/RoA-Stream-Tool/wiki/Installation)
 
 You can find information about each plugin below:
-- [EasyGUISection]
+- [EasyGUISection](https://github.com/Ateozc/RoA-Stream-Tool/wiki/EasyGUISection)
 - [OBS Control](https://github.com/Ateozc/RoA-Stream-Tool/wiki/OBS-Control)
 - 
