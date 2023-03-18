@@ -118,6 +118,12 @@ If this is toggled off, you will manually have to hit Update on the tool to push
 If this is toggled on, Stream Tool data will automatically push itself to the Stream upon update of the RoAState.json
 
 ## Start OBS Control
-This is a button that starts the Auto control of OBS. It can do the follow, based upon the toggles enabled
-* Auto Record the set, which is based upon clicking the button and when the set ends (based upon when a players score hits the minimum needed to end the set).
-*
+This is a button that starts the Auto control of OBS. It can do the following, based upon the toggles enabled
+* Scene Control to control which scenes show on the screen based upon where we are in a set.
+* Auto Record the set. This will end when the set has finished (a set ends when a player's score hits the minimum needed to end the set. 2 in Bo3, 3 in Bo5).
+* Auto create Thumbnail (Requires Vod Directory)
+* Auto File Rename (Requires Vod Directory)
+
+In order to use the OBS Control you will have to specify at least one of the following
+* Auto Recording
+* Scene Control (this requires Start and In Game scenes).
