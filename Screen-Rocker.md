@@ -117,7 +117,7 @@ If this is toggled off, you will manually have to hit Update on the tool to push
 
 If this is toggled on, Stream Tool data will automatically push itself to the Stream upon update of the RoAState.json
 
-### Start OBS Control
+### Start Auto OBS Control
 This is a button that starts the Auto control of OBS. It can do the following, based upon the toggles enabled
 * Scene Control to control which scenes show on the screen based upon where we are in a set.
 * Auto Record the set. This will end when the set has finished (a set ends when a player's score hits the minimum needed to end the set. 2 in Bo3, 3 in Bo5).
@@ -136,11 +136,83 @@ The way it runs is as follows (if it mentions something with the toggle, assume 
 2. After a delay of 1.5 seconds, it will get a thumbnail screenshot of the character information on the VS Screen.html (this means, itll be our default thumbnail always).
 3. After a delay of 5 seconds since we changed to the Start Scene, it will transition to the Transition Scene or the In Game scene (this depends on if we are currently 'In Match'
 4. Wait for one of the following to occur:
-* In Match changes, we will swap the scenes immediately. (Loops indefinitely until end of set occurs).
-* Set ends, we will follow end of set procedures
-* Wait for the Auto OBS Control to be stopped, which will proceed to end of set procedures.
+  * In Match changes, we will swap the scenes immediately. (Loops indefinitely until end of set occurs).
+  * Set ends, we will follow end of set procedures
+  * Wait for the Auto OBS Control to be stopped, which will proceed to end of set procedures.
 5. If we are here, we are starting the end of set procedures.
 6. Stop recording
 7. Change the scene to the End Scene
 8. After a delay of 6 seconds, Rename and Move all vod files (mp4, flv, and png)
 9. OBS Control sets itself to off, and you are then free to enable it again (given you have reset scores).
+
+### Scene Control
+This toggle gives you the ability to use automatic Scene Transitions. Currently only supports 4 scenes, with 2 of them being required.
+In order to use Scene Control, you must have a Start Scene and an In Game Scene. If you dont have them, it will not work.
+If you dont have a Transition Scene it will use the Start Scene as the Transition Scene.
+If you dont have an End Scene, it will use the In Game Scene instead.
+
+You are able to toggle this off at any point during the Auto OBS Control. 
+If toggled off, OBS scenes will need to be handled manually.
+
+### Auto Recording
+If toggled on, this will start recording the set and stop recording when the set is completed. 
+The Set starts when you click the button to Start Auto OBS Control.
+The Set stops when a player hits the required score to end the set or you click the Stop Auto OBS Control button.
+If toggled off, you will have to control recording manually through OBS (or via the OBS Control Start Recording button).
+
+### Auto create Thumbnail
+If toggled on, this will create a thumbnail based on the VS Screen.html. If you need examples, you can always view my youtube.
+This does require you to have a Vod Directory selected in the Vod Rename plugin section.
+All thumbnails will be named with the current timestamp in png format. 
+Example: 1678751362440.png
+If toggled off, this will not create a thumbnail and you will have to make one yourself. 
+
+### Auto File Rename
+If toggled on, after a set finishes, it will rename all the Vod files in the provided directory, and move them to the subfolder structure here:
+Vod Directory Folder\Tournament Name\Game\MatchInfo.
+For more information on how the Vod Rename works, please check out the documentation for the Vod Rename plugin.
+If toggled off, no files will be renamed/moved.
+
+### Scene Selectors
+Scenes are used in OBS to show different screens. If you have been using the stream tool then you already have the 2 main scenes we need. This will explain each scene for you in depth.
+* 1 - Start Scene
+  * This scene is REQUIRED.
+  * The first main scene is the Start Scene. 
+  * This should be the scene that contains "VS Screen.html"
+  * This will be used at the start of a set.
+* 2 - Transition Scene
+  * This scene is OPTIONAL.
+  * This scene can be any scene you want. 
+  * If you dont select a scene, this will default to the Start Scene.
+  * This scene will be used after the Start Scene plays out, during the set when the players are not currently In Match.
+* 3 - In Game Scene
+  * This scene is REQUIRED.
+  * The second main scene is the In Game Scene. 
+  * This should be the scene that contains "RoA Scoreboard.html"
+  * This scene will be used after the Start Scene plays out, during the set when the players are currently In Match.
+* 4 - End Scene
+  * This scene is OPTIONAL.
+  * This scene can be any scene you want. 
+  * If you dont select a scene, this will default to the In Game Scene.
+  * This scene will be used when the end of a set has been triggered.
+  * In terms of vods, this will not be scene, as we stop recording before transitioning to it. 
+
+As an example, if you watch any of my vods it will show this progression in order: Start Scene, Transition Scene, In Game Scene, Transition Scene, In Game Scene, End Scene. (The In Game/Transition scene can switch back and forth as long as the set is still ongoing).
+Further explanation of my own items:
+My Start Scene is the basic Scene I was using that had the "Vs Screen.html" file.
+My Transition Scene is a slightly different scene than my start scene. While it just so happens to contain the "Vs Screen.html", it also contains video stream of the game. So that way, you can see both the Player info, Scores, Tourney information, as well as what the players are currently doing on the game.
+My In Game Scene is just that... The players playing against each other. It is the scene that contains the "RoA Scoreboard.html"
+Lastly, you cant see my End Scene because, as i mentioned prior, the End Scene is more of a "We'll be right back" kind of screen. It gets cut off the vods because it isn't needed. It is more for you, as a streamer, to be able to automatically cut to a different scene when the set ends.
+![image](https://user-images.githubusercontent.com/12535808/226132962-77490830-2d26-47af-a6f3-9d1f1cefc7cb.png)
+![image](https://user-images.githubusercontent.com/12535808/226133031-bdc85f8e-c490-4c3f-aa2c-c67e85bba01f.png)
+![image](https://user-images.githubusercontent.com/12535808/226133104-4322bb83-0aba-48f2-86b2-283eddfc817f.png)
+![image](https://user-images.githubusercontent.com/12535808/226133191-11511ce6-6ab6-4f7c-8f74-3ffdbb0995e6.png)
+![image](https://user-images.githubusercontent.com/12535808/226133258-0f4815af-8a8a-4c96-b090-3e934ecb3f71.png)
+![image](https://user-images.githubusercontent.com/12535808/226133473-0be0bfc5-ec60-41a9-ac88-bd3311156c7a.png)
+
+
+
+
+
+
+
