@@ -40,7 +40,6 @@ Yea. I know. Crazy hard to setup if you intend on using the full automation. If 
 12. Once you have setup everything and have the game running in 1080p full screen, it will track the changes in the RoAState.json.
 13. Done.
 
-
 ---
 ## How to Use
 In this section, I will go over each toggle and explain every detail I can. This matters most for those of you who use dont want to use the Screen Rocker application or intend on using replays/workshop.
@@ -64,14 +63,61 @@ That section will give you a complete rundown of what you can/can't do.
 
 You will still want to read about what each toggle does, as that section will reference them. Most are self explanatory.
 Alright. Lets walk through what each toggle does so you know how to use it.
-
----
-## Toggles and what they do
 ### Enable Screen Rocker
 This enables the functionality of "using" the RoAState.json. This doesn't mean it actually uses any of it.
+
 With this enabled, you are able to control OBS, even if you dont use the other toggles. Neat right?
 Those of you who cant use the Screen Rocker tool, are using workshop, or using replays can still get most of the functionality out of this.
 
+If this is disabled, all the other items will cease to update/run. This means you can setup which items you want then enable this. (Say you want Characters to update, but not skins, it will do so without updating the characters on the tool until the Enable Screen Rocker checkbox is checked).
+
+In the event the tool registers that a player has won, it will auto-disable itself. (player has a score of 3 in a Bo5, or score of 2 in a Bo3). This aspect works based upon the tool, and doesn't require the RoAState.json to update the score.
+NOTE: If you disable this while the Auto OBS Control is running, it will NOT always stop the recording.
+
 ### Enable 'In Match' Override
 This has a primary purpose of being used to override the RoAState.json that indicates if players are in a match or not.
-This is important because the way Screen Rocker controls OBS from the Stream Tool is partly ran by this value. This toggle allows you to override the value yourself, which works for everyone (including those who aren't even using the Screen Rocker application).
+This is important because the way Screen Rocker controls OBS from the Stream Tool is partly ran by this value. This toggle allows you to override the value yourself, which works for everyone (including those who aren't even using the Screen Rocker application). 
+
+### In Match
+This shows whether or not the players are currently in a match. Depending on whether or not this is checked will change which Scene on OBS the Auto OBS Control will show. While checked, it means they are in a match playing against each other (as in, they already selected the stage and are playing)
+
+If the players are not in the match, it will show the Transition scene(if selected, otherwise, it will use the In Game scene).
+
+If the players are in a match, it will show the In Game scene.
+
+If you have the override enabled, you can forcibly change which scene shows.
+
+### Character Update
+If this is toggled on, it will update the players characters based upon the data in RoAState.json. This works for all 4 players.
+
+If this is toggled off, you cannot toggle the Skin Update checkbox.
+
+### Skin Update
+If this is toggled off, it will use the default skin, always.
+
+If this is toggled on, it will try to use the player's preset skin. If it cant, it will default to the Default skin.
+
+### Team Color Update
+If this is toggled off, the team colors in the tool will not be adjusted.
+
+If this is toggled on, the team colors will reflect the player slots (unless you are doing Dubs. In which case, itll always be red/blue).
+
+### Score Update
+If this is toggled off, the score will not be automatically set by the tool.
+
+If this is toggled on, the score for both players will automatically be set.
+
+## BestOf Update
+If this is toggled off, the BestOf will not be automatically set by the tool.
+
+If this is toggled on, the BestOf will automatically be set.
+
+## Auto Apply Update
+If this is toggled off, you will manually have to hit Update on the tool to push the Stream Tool data to the Stream (data referring to the player information, tournament, round, etc).
+
+If this is toggled on, Stream Tool data will automatically push itself to the Stream upon update of the RoAState.json
+
+## Start OBS Control
+This is a button that starts the Auto control of OBS. It can do the follow, based upon the toggles enabled
+* Auto Record the set, which is based upon clicking the button and when the set ends (based upon when a players score hits the minimum needed to end the set).
+*
