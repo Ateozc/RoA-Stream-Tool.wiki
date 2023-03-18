@@ -9,19 +9,19 @@ If you dont want to use the external tool, but still want some of the other feat
 
 The tool has many toggleable items that can control how things handle. While it does read from the RoAState.json file, you can choose what it uses.
 Features of this tool include:
-- Auto Check if players are in match (Ie: they are fighting, and not in stage/character select).
-- Auto Character change
-- Auto Skin select
-- Auto Team Color update
-- Auto Score Update
-- Auto Best Of Update
-- Auto Apply updates (this will apply any changes automatically to the stream tool whenever the RoAState.json is updated).
+* Auto Check if players are in match (Ie: they are fighting, and not in stage/character select).
+* Auto Character change
+* Auto Skin select
+* Auto Team Color update
+* Auto Score Update
+* Auto Best Of Update
+* Auto Apply updates (this will apply any changes automatically to the stream tool whenever the RoAState.json is updated).
 
 Screen Rocker OBS features (These require the OBS Plugin to work).
-- Full OBS Control with Scene changes
-- Auto Recording
-- Auto create Thumbnail 
-- Auto File Rename (Requires the Vod Rename plugin)
+* Full OBS Control with Scene changes
+* Auto Recording
+* Auto create Thumbnail 
+* Auto File Rename (Requires the Vod Rename plugin)
 ---
 ## Setup
 1. If you haven't already, please setup OBS Control and Vod Rename. Once completed, proceed.
@@ -45,13 +45,13 @@ In this section, I will go over each toggle and explain every detail I can. This
 At this moment in time, Replays/Workshop do not work with the Screen Rocker application and do not update it correctly. As those are not fully supported it will require you to do things a bit differently (dont worry, its all stuff within the Tool itself).
 
 If you cant use the Screen Rocker application, are using workshop, or using replays, here are the features you cannot use at this time:
-- Auto "In Match"
-- Auto Character Select
-- Auto Skin Select
-- Auto Team Color Update
-- Auto Score Update
-- Auto BestOf Update
-- Auto Apply Update
+* Auto "In Match"
+* Auto Character Select
+* Auto Skin Select
+* Auto Team Color Update
+* Auto Score Update
+* Auto BestOf Update
+* Auto Apply Update
 
 While you can technically have them enabled, the Screen Rocker will not correctly update the RoAState.json for you. This means you will end up with incorrect characters and the like.
 
