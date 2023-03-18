@@ -1,3 +1,21 @@
+## Information
+Screen Rocker Bundle (includes the following items)
+- Screen Rocker support (with automation to control OBS and Auto Rename files)
+- Vod Rename support
+- OBS Control support
+
+Individual Items
+- Vod Rename support
+- OBS Control support
+
+I do plan to add more in the future. Each item I add will either be bundled together or separate pieces. Ill list whether or not a few items are a bundle or not. The way this will work is with each release I will do the following:
+- 1 zip that contains just Readeks version (Stream Tool - Lite)
+- 1 zip that contains all my plugins. (All Plugins)
+- 1 zip per plugin bundle (you can pick and choose which ones you want)
+- 1 zip containing the Screen Rocker application. (Screen Rocker.zip)
+- 1 zip with a complete version. This will includes: Readeks base Stream Tool, all of my plugins, and the Screen Rocker folder. (Stream Tool - Complete
+
+## Installation
 Installation is supposed to be as simple as installing Readeks version. My plugins simply add a few files here and there, so no real issues combining the 2.
 Depending on if you already have the stream tool or not will change this slightly.
 
