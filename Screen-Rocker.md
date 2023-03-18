@@ -107,17 +107,17 @@ If this is toggled off, the score will not be automatically set by the tool.
 
 If this is toggled on, the score for both players will automatically be set.
 
-## BestOf Update
+### BestOf Update
 If this is toggled off, the BestOf will not be automatically set by the tool.
 
 If this is toggled on, the BestOf will automatically be set.
 
-## Auto Apply Update
+### Auto Apply Update
 If this is toggled off, you will manually have to hit Update on the tool to push the Stream Tool data to the Stream (data referring to the player information, tournament, round, etc).
 
 If this is toggled on, Stream Tool data will automatically push itself to the Stream upon update of the RoAState.json
 
-## Start OBS Control
+### Start OBS Control
 This is a button that starts the Auto control of OBS. It can do the following, based upon the toggles enabled
 * Scene Control to control which scenes show on the screen based upon where we are in a set.
 * Auto Record the set. This will end when the set has finished (a set ends when a player's score hits the minimum needed to end the set. 2 in Bo3, 3 in Bo5).
@@ -125,5 +125,22 @@ This is a button that starts the Auto control of OBS. It can do the following, b
 * Auto File Rename (Requires Vod Directory)
 
 In order to use the OBS Control you will have to specify at least one of the following
-* Auto Recording
 * Scene Control (this requires Start and In Game scenes).
+* Auto Recording
+* Auto create Thumbnail
+* Auto File Rename
+
+Once started, OBS Control can be stopped, which will attempt to stop recording (if you have auto recording enabled).
+The way it runs is as follows (if it mentions something with the toggle, assume you have it enabled for that step to hit):
+1. Change Scene to Start Scene
+2. After a delay of 1.5 seconds, it will get a thumbnail screenshot of the character information on the VS Screen.html (this means, itll be our default thumbnail always).
+3. After a delay of 5 seconds since we changed to the Start Scene, it will transition to the Transition Scene or the In Game scene (this depends on if we are currently 'In Match'
+4. Wait for one of the following to occur:
+* In Match changes, we will swap the scenes immediately. (Loops indefinitely until end of set occurs).
+* Set ends, we will follow end of set procedures
+* Wait for the Auto OBS Control to be stopped, which will proceed to end of set procedures.
+5. If we are here, we are starting the end of set procedures.
+6. Stop recording
+7. Change the scene to the End Scene
+8. After a delay of 6 seconds, Rename and Move all vod files (mp4, flv, and png)
+9. OBS Control sets itself to off, and you are then free to enable it again (given you have reset scores).
