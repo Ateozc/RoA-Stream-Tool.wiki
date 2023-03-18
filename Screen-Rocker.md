@@ -24,6 +24,8 @@ Screen Rocker OBS features (These require the OBS Plugin to work).
 * Auto File Rename (Requires the Vod Rename plugin)
 ---
 ## Setup
+Yea. I know. Crazy hard to setup if you intend on using the full automation. If you need someone to help walk you through this setup, you can always reach out to me as I have done this many times.
+
 1. If you haven't already, please setup OBS Control and Vod Rename. Once completed, proceed.
 2. If you intend on having the game auto update, you will need to also setup the Screen Rocker application. (Skip to step 13 if you are only using this with replays/workshop or are not on Windows).
 3. Where you placed the files from the zip there should be a folder called "Screen Rocker"
@@ -38,7 +40,7 @@ Screen Rocker OBS features (These require the OBS Plugin to work).
 12. Once you have setup everything and have the game running in 1080p full screen, it will track the changes in the RoAState.json.
 13. Done.
 
-Yea. I know. Crazy hard to setup if you intend on using the full automation. If you need someone to help walk you through this setup, you can always reach out to me as I have done this many times.
+
 ---
 ## How to Use
 In this section, I will go over each toggle and explain every detail I can. This matters most for those of you who use dont want to use the Screen Rocker application or intend on using replays/workshop.
@@ -57,10 +59,12 @@ While you can technically have them enabled, the Screen Rocker will not correctl
 
 "Does this mean I can't use it?"
 No. It just means that you will have to still handle those things. You can still utilize the Auto OBS Control if you follow my guide below "Using Screen Rocker for Replays/Workshop"
+
 That section will give you a complete rundown of what you can/can't do.
 
 You will still want to read about what each toggle does, as that section will reference them. Most are self explanatory.
 Alright. Lets walk through what each toggle does so you know how to use it.
+
 ---
 ## Toggles and what they do
 ### Enable Screen Rocker
