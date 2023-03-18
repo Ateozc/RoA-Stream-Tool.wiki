@@ -23,3 +23,11 @@ Depending on if you already have the stream tool or not will change this slightl
 2. Find where you want to install the Stream Tool.
 3. Place files into that folder. (If a previous version exists, simply place these files into that folder. Accept any time it asks you to overwrite a file).
 4. Done. 
+
+The Folder structure should look like this:
+\Stream Tool\Resources\Scripts
+If your Stream Tool folder is named differently, you will want to have it named "Stream Tool".
+If you dont want to rename it, all the subfiles for plugins will need to be placed inside of the folder yourself.
+(As in, Contents under "Stream Tool" folder in the zip files will need to be placed under your equivalent Stream Tool folder)
+
+When in doubt, follow folder structure.
