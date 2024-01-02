@@ -4,8 +4,8 @@ StartGG integration was a planned feature ages ago for me. This is going to be a
 The startGG integration is capable of doing the following:
 - Grab all participants for an event
 - Populate current in progress match for a player into the stream tool
-- Populate the player information for set based upon the following
--- Can use the Player Profiles stored in the Stream Tool
+*  Populate the player information for set based upon the following
+** Can use the Player Profiles stored in the Stream Tool
 -- Can use the data from the StartGG profile
 -- Can prioritize using data from one, and fill data into empty fields from the other.
 --- Example: Player has Pronouns in StartGG but not on the Stream Tool, you can choose to use the StartGG pronouns instead of having that blank. The reverse is also true.
