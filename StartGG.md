@@ -51,8 +51,8 @@ If not checked, it will only use one profile or the other.
 * Populate Round Name
 * * When populating the match information it will also populate the Round Name from StartGG.
 * Populate current match info from Player
--- Populates the current match information for the selected player based upon the selections above. The match will only be found if the selected player is currently in a match. The match in StartGG must be in "Match Started" state.
-- Update StartGG Set
--- Updates the StartGG set with the current match information. *Requires you to populate the match information first.
+* * Populates the current match information for the selected player based upon the selections above. The match will only be found if the selected player is currently in a match. The match in StartGG must be in "Match Started" state.
+* Update StartGG Set
+* * Updates the StartGG set with the current match information. *Requires you to populate the match information first.
 
 
