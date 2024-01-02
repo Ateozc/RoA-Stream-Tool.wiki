@@ -46,8 +46,9 @@ Once you have established a connection with StartGG, itll grab the event informa
 * * When selected, the Player profile information will be populated based upon StartGG data. (Player GamerTag, Sponsor, Pronouns, and Socials).
 * Prioritize Non Empty Values
 * * When selected, the Player profile information will be populated first by Profile data within the Stream Tool (unless the above checkmark is used). After that, any fields that do not have a value will be backfilled from the other profile.
-Example: A player has pronouns in StartGG but none in the Stream Tool. The player has no socials on StartGG and all the socials on the Stream Tool. This would allow you to combine them into a single Profile with all the information.
-If not checked, it will only use one profile or the other.
+* * *Example: A player has pronouns in StartGG but none in the Stream Tool. The player has no socials on StartGG and all the socials on the Stream Tool. 
+* * *This would allow you to combine them into a single Profile with all the information.
+* * If not checked, it will only use one profile or the other.
 * Populate Round Name
 * * When populating the match information it will also populate the Round Name from StartGG.
 * Populate current match info from Player
